@@ -13,6 +13,7 @@
 
 - `index.html`: the whole presentation, with a clickable regions map
 - `art/`: 49 paintings and the map
+- `card.jpg`, `favicon.svg`, `favicon.png` and `apple-touch-icon.png`: the link preview and icons
 
 ## Credits
 
